@@ -1,0 +1,21 @@
+timestamp,run_name,epoch,train_loss,val_loss,checkpoint_path
+20-05-26 14:28,d64_bs16_lr0.0001_k3_el3_df64,1,0.2333573225293447,0.13673559248447417,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k3_el3_df64.pt
+20-05-26 14:59,d64_bs16_lr0.0001_k3_el3_df64,2,0.1074469692358304,0.087665187,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k3_el3_df64.pt
+20-05-26 15:25,d64_bs16_lr0.0001_k3_el3_df64,3,0.077213254,0.069933198,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k3_el3_df64.pt
+20-05-26 15:47,d64_bs16_lr0.0001_k3_el3_df64,4,0.057201082,0.046708185805806095,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k3_el3_df64.pt
+20-05-26 16:10,d64_bs16_lr0.0001_k3_el3_df64,5,0.041871703,0.032968425,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k3_el3_df64.pt
+20-05-26 17:25,d32_bs16_lr0.0001_k3_el3_df32,1,0.34774139186676084,0.22951392693178993,checkpoints\anomaly_transformer_d32_bs16_lr0.0001_k3_el3_df32.pt
+20-05-26 17:47,d32_bs16_lr0.0001_k3_el3_df32,2,0.20474474182879507,0.166251094,checkpoints\anomaly_transformer_d32_bs16_lr0.0001_k3_el3_df32.pt
+20-05-26 18:14,d32_bs16_lr0.0001_k3_el3_df32,3,0.15495480489082375,0.13649671417261872,checkpoints\anomaly_transformer_d32_bs16_lr0.0001_k3_el3_df32.pt
+20-05-26 18:40,d32_bs16_lr0.0001_k3_el3_df32,4,0.12652585793206764,0.11890927395650319,checkpoints\anomaly_transformer_d32_bs16_lr0.0001_k3_el3_df32.pt
+20-05-26 19:04,d32_bs16_lr0.0001_k3_el3_df32,5,0.1085948844386733,0.1031023929906743,checkpoints\anomaly_transformer_d32_bs16_lr0.0001_k3_el3_df32.pt
+20-05-26 19:57,d64_bs16_lr0.0001_k1.0_el3_df64,1,0.19205983020701228,0.095816843,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k1.0_el3_df64.pt
+20-05-26 20:32,d64_bs16_lr0.0001_k1.0_el3_df64,2,0.072515871,0.052084374,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k1.0_el3_df64.pt
+20-05-26 20:59,d64_bs16_lr0.0001_k1.0_el3_df64,3,0.049037082,0.038398416,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k1.0_el3_df64.pt
+20-05-26 21:26,d64_bs16_lr0.0001_k1.0_el3_df64,4,0.036258317,0.026662872191518545,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k1.0_el3_df64.pt
+20-05-26 21:53,d64_bs16_lr0.0001_k1.0_el3_df64,5,0.026402759,0.017606587946148854,checkpoints\anomaly_transformer_d64_bs16_lr0.0001_k1.0_el3_df64.pt
+20-05-26 22:53,d64_bs16_lr0.001_k3_el3_df64,1,0.099015629,0.055504005945154596,checkpoints\anomaly_transformer_d64_bs16_lr0.001_k3_el3_df64.pt
+20-05-26 23:16,d64_bs16_lr0.001_k3_el3_df64,2,0.033702727169924014,0.031254185941070316,checkpoints\anomaly_transformer_d64_bs16_lr0.001_k3_el3_df64.pt
+20-05-26 23:38,d64_bs16_lr0.001_k3_el3_df64,3,0.028366158312667485,0.031639107,checkpoints\anomaly_transformer_d64_bs16_lr0.001_k3_el3_df64.pt
+21-05-26 00:00,d64_bs16_lr0.001_k3_el3_df64,4,0.022140774,0.023540299388446977,checkpoints\anomaly_transformer_d64_bs16_lr0.001_k3_el3_df64.pt
+21-05-26 00:22,d64_bs16_lr0.001_k3_el3_df64,5,0.024345255,0.026899479,checkpoints\anomaly_transformer_d64_bs16_lr0.001_k3_el3_df64.pt
